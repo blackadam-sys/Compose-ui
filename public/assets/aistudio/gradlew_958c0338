@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+# Termux-friendly launcher. If a system Gradle is installed, use it.
+# Generate the standard Gradle wrapper with: gradle wrapper --gradle-version 8.13
+set -eu
+if command -v gradle >/dev/null 2>&1; then
+  exec gradle "$@"
+fi
+echo "Gradle is not installed. On Termux run: pkg install gradle openjdk-17" >&2
+exit 127

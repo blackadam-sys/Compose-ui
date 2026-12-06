@@ -1,0 +1,6 @@
+{
+  "name": "Fabulous Life",
+  "description": "A warm, modern personal development and habit-building companion with daily routines, guided journeys, mindfulness practices, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

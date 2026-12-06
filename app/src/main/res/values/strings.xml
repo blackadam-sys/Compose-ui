@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Fabulous Life</string>
+    <string name="app_tagline">Your life. Your rhythm. Your transformation.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_journeys">Journeys</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_wellness">Wellness</string>
+    <string name="nav_profile">Profile</string>
+    <string name="content_desc_sunrise_banner">Serene sunrise over rolling hills illustration</string>
+    <string name="content_desc_journey_banner">Mountain trail personal growth illustration</string>
+    <string name="content_desc_wellness_banner">Tranquil botanical lotus sanctuary illustration</string>
+    <string name="content_desc_navigate_back">Navigate back</string>
+    <string name="content_desc_add_habit">Add new habit</string>
+    <string name="content_desc_archive_habit">Archive habit</string>
+    <string name="content_desc_move_step_up">Move routine step up</string>
+    <string name="content_desc_move_step_down">Move routine step down</string>
+    <string name="content_desc_edit_step">Edit routine step</string>
+    <string name="content_desc_delete_routine">Delete routine</string>
+</resources>
